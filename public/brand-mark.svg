@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="988 268 776 678" width="776" height="678">
+<style>
+.sp{fill:none;stroke:url(#gP);stroke-width:12;stroke-linecap:round;stroke-linejoin:round}
+.sp.brow{stroke-linejoin:miter;stroke-miterlimit:4}
+.sp.head{stroke-width:13}
+.si{fill:none;stroke:url(#gI);stroke-width:12;stroke-linecap:round;stroke-linejoin:round}
+.si.r1{stroke-width:9}.si.r2{stroke-width:11}
+.fp{fill:url(#gP)}.fi{fill:url(#gI)}
+.irisL,.irisR{fill:none;stroke:url(#gE);stroke-width:28}
+.browL{fill:url(#gBL)}.browR{fill:url(#gBR)}
+.pupil{fill:#ffffff}
+.pupil{fill:#161b2b}.beakR{fill:#c9b8fb}.browL,.browR{opacity:.22}</style>
+<defs>
+<linearGradient id="gP" gradientUnits="userSpaceOnUse" x1="1000" y1="900" x2="1750" y2="300">
+ <stop offset="0" stop-color="#5e2596"/><stop offset=".3" stop-color="#6f30ab"/><stop offset=".45" stop-color="#9449cb"/><stop offset=".7" stop-color="#b762ef"/><stop offset="1" stop-color="#c977fd"/></linearGradient>
+<linearGradient id="gI" gradientUnits="userSpaceOnUse" x1="1000" y1="900" x2="1750" y2="300">
+ <stop offset=".2" stop-color="#4337a2"/><stop offset=".35" stop-color="#4e42a8"/><stop offset=".6" stop-color="#6449bb"/><stop offset=".75" stop-color="#7656d0"/><stop offset="1" stop-color="#7e5cd8"/></linearGradient>
+<linearGradient id="gE" gradientUnits="userSpaceOnUse" x1="1000" y1="900" x2="1750" y2="300">
+ <stop offset=".3" stop-color="#a473f7"/><stop offset=".5" stop-color="#ad7cfa"/><stop offset=".8" stop-color="#cc93fe"/></linearGradient>
+<linearGradient id="gBL" gradientUnits="userSpaceOnUse" x1="1225" y1="465" x2="1345" y2="600">
+ <stop offset="0" stop-color="#3a1d63" stop-opacity="0"/><stop offset=".45" stop-color="#3d1f68"/><stop offset="1" stop-color="#55307f"/></linearGradient>
+<linearGradient id="gBR" gradientUnits="userSpaceOnUse" x1="1526.0" y1="465" x2="1406.0" y2="600">
+ <stop offset="0" stop-color="#3a1d63" stop-opacity="0"/><stop offset=".45" stop-color="#3e2069"/><stop offset="1" stop-color="#5d3289"/></linearGradient>
+</defs>
+<g id="owl">
+<path class="browL" d="M1243,462 L1298,474 L1298,508 L1355,560 L1355,620 L1250,512 L1205,495 Z"/>
+<path class="sp" d="M1027,311 L1138,422 L1203,422 L1243,462"/>
+<path class="sp" d="M1125,346 L1201,422"/>
+<path class="sp brow" d="M1053,395 L1120,462 L1250,512 L1355,621 L1355,560 L1298,508 L1298,435 L1257,394"/>
+<path class="sp head" d="M1195.6,378.2 A299,299 0 0 1 1273.2,336"/>
+<path class="sp" d="M1106.9,493.1 A160,160 0 0 0 1298.7,725.9 L1375.5,802.6"/>
+<path class="sp" d="M1283,732 L1283,818"/>
+<path class="sp" d="M1283,776 L1332,825 L1332,882"/>
+<path class="fp" fill-rule="evenodd" d="M1263.5,837 a19.5,19.5 0 1 0 39,0 a19.5,19.5 0 1 0 -39,0 Z M1274.5,837 a8.5,8.5 0 1 1 17,0 a8.5,8.5 0 1 1 -17,0 Z"/>
+<circle class="fp" cx="1027" cy="311" r="18"/>
+<circle class="fp" cx="1243" cy="461" r="17.5"/>
+<circle class="fp" cx="1257" cy="394" r="17.5"/>
+<circle class="fp" cx="1084" cy="575.5" r="18"/>
+<path class="fp" fill-rule="evenodd" d="M1092,333 a20,20 0 1 0 40,0 a20,20 0 1 0 -40,0 Z M1103,333 a9,9 0 1 1 18,0 a9,9 0 1 1 -18,0 Z"/>
+<path class="fp" fill-rule="evenodd" d="M1020,382 a20,20 0 1 0 40,0 a20,20 0 1 0 -40,0 Z M1031,382 a9,9 0 1 1 18,0 a9,9 0 1 1 -18,0 Z"/>
+<path class="si" d="M1319,333 L1319,395 L1339,415 L1339,485"/>
+<circle class="fi" cx="1319" cy="333" r="16"/>
+<path class="si r1" d="M1181.1,516.8 A86,86 0 0 0 1287,650"/>
+<path class="si r2" d="M1147,510.1 A117,117 0 0 0 1145.5,638.6"/>
+<path class="si r2" d="M1167.8,664.3 A117,117 0 0 0 1341,640.9"/>
+<path class="fi" fill-rule="evenodd" d="M1135.7,652.3 a20,20 0 1 0 40,0 a20,20 0 1 0 -40,0 Z M1147.2,652.3 a8.5,8.5 0 1 1 17,0 a8.5,8.5 0 1 1 -17,0 Z"/>
+<circle class="fi" cx="1097" cy="700" r="10"/>
+<circle class="fi" cx="1143" cy="743" r="11"/>
+<circle class="fi" cx="1193" cy="767" r="12.5"/>
+<path class="si" d="M1240,770 L1240,812"/>
+<path class="irisL" d="M1217.2,532.7 A50.5,50.5 0 1 0 1292,591.1"/>
+<circle class="pupil" cx="1229" cy="558.5" r="11"/>
+<path class="browR" d="M1508,462 L1453,474 L1453,508 L1396,560 L1396,620 L1501,512 L1546,495 Z"/>
+<path class="sp" d="M1724,311 L1613,422 L1548,422 L1508,462"/>
+<path class="sp" d="M1626,346 L1550,422"/>
+<path class="sp brow" d="M1698,395 L1631,462 L1501,512 L1396,621 L1396,560 L1453,508 L1453,435 L1494,394"/>
+<path class="sp head" d="M1555.4,378.2 A299,299 0 0 0 1477.8,336"/>
+<path class="sp" d="M1644.1,493.1 A160,160 0 0 1 1452.3,725.9 L1375.5,802.6"/>
+<path class="sp" d="M1468,732 L1468,818"/>
+<path class="sp" d="M1468,776 L1419,825 L1419,882"/>
+<path class="fp" fill-rule="evenodd" d="M1448.5,837 a19.5,19.5 0 1 0 39,0 a19.5,19.5 0 1 0 -39,0 Z M1459.5,837 a8.5,8.5 0 1 1 17,0 a8.5,8.5 0 1 1 -17,0 Z"/>
+<circle class="fp" cx="1724" cy="311" r="18"/>
+<circle class="fp" cx="1508" cy="461" r="17.5"/>
+<circle class="fp" cx="1494" cy="394" r="17.5"/>
+<circle class="fp" cx="1667" cy="575.5" r="18"/>
+<path class="fp" fill-rule="evenodd" d="M1619,333 a20,20 0 1 0 40,0 a20,20 0 1 0 -40,0 Z M1630,333 a9,9 0 1 1 18,0 a9,9 0 1 1 -18,0 Z"/>
+<path class="fp" fill-rule="evenodd" d="M1691,382 a20,20 0 1 0 40,0 a20,20 0 1 0 -40,0 Z M1702,382 a9,9 0 1 1 18,0 a9,9 0 1 1 -18,0 Z"/>
+<path class="si" d="M1432,333 L1432,395 L1412,415 L1412,485"/>
+<circle class="fi" cx="1432" cy="333" r="16"/>
+<path class="si r1" d="M1569.9,516.8 A86,86 0 0 1 1464,650"/>
+<path class="si r2" d="M1604,510.1 A117,117 0 0 1 1605.5,638.6"/>
+<path class="si r2" d="M1583.2,664.3 A117,117 0 0 1 1410,640.9"/>
+<path class="fi" fill-rule="evenodd" d="M1575.3,652.3 a20,20 0 1 0 40,0 a20,20 0 1 0 -40,0 Z M1586.8,652.3 a8.5,8.5 0 1 1 17,0 a8.5,8.5 0 1 1 -17,0 Z"/>
+<circle class="fi" cx="1654" cy="700" r="10"/>
+<circle class="fi" cx="1608" cy="743" r="11"/>
+<circle class="fi" cx="1558" cy="767" r="12.5"/>
+<path class="si" d="M1511,770 L1511,812"/>
+<path class="irisR" d="M1533.8,532.7 A50.5,50.5 0 1 1 1459,591.1"/>
+<circle class="pupil" cx="1522" cy="558.5" r="11"/>
+<path class="sp" d="M1375.5,333 L1375.5,510"/>
+<circle class="fp" cx="1375.5" cy="333" r="18"/>
+<circle class="fp" cx="1375.5" cy="510" r="18"/>
+<path class="sp" d="M1375.5,800 L1375.5,892"/>
+<circle class="fp" cx="1375.5" cy="907" r="17"/>
+<path fill="#6650c8" d="M1375.5,637 L1341.5,683 L1375.5,758 Z"/>
+<path class="beakR" fill="#f8f6fe" d="M1375.5,637 L1409.5,683 L1375.5,758 Z"/>
+</g>
+</svg>
