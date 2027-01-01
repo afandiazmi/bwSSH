@@ -1,0 +1,95 @@
+name: Bug report
+description: Something in bwSSH is broken or behaves unexpectedly.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please remove passwords, private keys, hostnames and tokens from logs or screenshots before posting.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: A clear description of the problem.
+      placeholder: The SFTP pane shows "server took too long to list" while an upload is running.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can a maintainer make the same thing happen?
+      placeholder: |
+        1. Open an SSH session
+        2. Upload a folder with many small files
+        3. Refresh the SFTP pane
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+      placeholder: The listing refreshes normally.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      placeholder: The listing times out after 20 seconds.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: bwSSH version
+      placeholder: "0.4.14"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: protocol
+    attributes:
+      label: Protocol
+      options:
+        - SSH
+        - SFTP
+        - Telnet
+        - Serial
+        - Local shell
+        - WSL
+        - RDP
+        - VNC
+        - Browser
+        - File / folder
+        - Other
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Paste relevant logs or attach screenshots. Remove secrets first.
+      render: shell
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and this has not been reported yet.
+          required: true
+        - label: I removed passwords, keys, tokens and private hostnames from anything attached.
+          required: true

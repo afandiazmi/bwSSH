@@ -2,6 +2,11 @@
 
 **Every connection. One calm workspace.**
 
+[![Release](https://github.com/afandiazmi/bwSSH/actions/workflows/release.yml/badge.svg)](https://github.com/afandiazmi/bwSSH/actions/workflows/release.yml)
+[![Latest release](https://img.shields.io/github/v/release/afandiazmi/bwSSH)](https://github.com/afandiazmi/bwSSH/releases)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)](#download)
+
 bwSSH (BitWise SSH) is a desktop multi-protocol workspace by [BitWise Technology Solutions](https://bitwise.edu.my). It brings SSH, SFTP, Telnet, serial consoles, local/WSL shells and remote desktops into one focused window — with native file drag-and-drop, a proper terminal, and credentials kept in the operating system vault.
 
 Built with a **Rust + Tauri** core and a React/xterm.js interface.
@@ -383,4 +388,14 @@ The visual language is derived from the BitWise owl mark: deep iris, soft lilac,
 
 See [docs/THIRD_PARTY_NOTICES.md](docs/THIRD_PARTY_NOTICES.md) for license details.
 
-© 2026 BitWise Technology Solutions. All rights reserved.
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, test commands, code style and the pull request process. Look for issues labelled `good first issue` if you want a small place to start.
+
+For security issues, report privately through [SECURITY.md](SECURITY.md) instead of opening a public issue.
+
+## License
+
+bwSSH is released under the [MIT License](LICENSE).
+
+© 2026 BitWise Technology Solutions.
